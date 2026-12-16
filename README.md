@@ -1,3 +1,12 @@
+# PanicLab — Open-Source Bilingual Panic Attack & Panic Disorder Playbook (EN / MS)
+
+An evidence-based, privacy-first interactive Progressive Web App ([paniclab.pages.dev](https://paniclab.pages.dev)) designed for patients, families, and clinicians — combining an instant `?sos=1` panic relief toolkit (breathing pacers, 60-second coping cards, 5-4-3-2-1 grounding, 999 cardiac red-flag triage, and clinician summary export) with 8 interactive chapters aligned with **DSM-5-TR**, **WHO ICD-11 (`6B01`)**, **NICE CG113**, **WFSBP v3**, and **Barlow & Craske** protocols.
+
+- **Live Demo:** https://paniclab.pages.dev
+- **Architecture:** Zero-dependency vanilla JS/HTML/CSS PWA, offline-ready, 100% client-side local storage with zero telemetry
+- **License:** [MIT](./LICENSE)
+
+---
 # PanicLab — Panduan Pintar, Visual & Bantuan Serangan Panik (Panic Attack & Panic Disorder Playbook)
 
 Aplikasi web playbook interaktif dwibahasa (**Bahasa Melayu Semula Jadi & English**) dengan **3 Lensa Paparan (`🫂 Saya` | `👨‍👩‍👧 Keluarga` | `🩺 Klinikal`)** dan sokongan **PWA (`manifest.json` + pintasan terus `?sos=1`)** untuk membantu pesakit, pasangan/ahli keluarga, rakan sekerja, dan pengamal kesihatan menguruskan serangan panik secara tenang, selamat, dan berasaskan bukti perubatan terkini.
