@@ -1,0 +1,8 @@
+# PanicLab
+
+Bilingual panic attack education, SOS breathing/grounding, 999 red-flag check, coping cards, CBT exposure guidance and doctor-note preparation. Educational only; first or different chest/breathing symptoms need urgent medical assessment.
+
+- Canonical: https://paniclab.pages.dev/
+- Languages: Bahasa Melayu, English
+- Privacy: personal notes and preferences are stored locally in the browser; users can clear saved browser data in the footer.
+- Safety: This is health education and visit preparation, not diagnosis, prescription, or a substitute for emergency care. In Malaysia, call 999 for emergency red flags.

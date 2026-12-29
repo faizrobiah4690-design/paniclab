@@ -20,9 +20,13 @@
   <meta name="twitter:title" content="PanicLab — Panduan Segera &amp; Playbook Interaktif Panic Attack" />
   <meta name="twitter:description" content="Bantuan nafas 1-klik, saringan pantas 999, Coping Card 60s &amp; latihan CBT (BM &amp; EN)." />
   <meta name="twitter:image" content="https://paniclab.pages.dev/og-card.svg" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"PanicLab","url":"https://paniclab.pages.dev/","applicationCategory":"HealthApplication","operatingSystem":"Web","inLanguage":["ms","en"],"isAccessibleForFree":true,"description":"Bilingual panic attack education, SOS breathing and grounding guide, 999 red-flag check and doctor-note preparation. Educational only; not a diagnosis or substitute for emergency care."}
+  </script>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body class="mode-layman">
+  <a class="skip-link" href="#top" data-en="Skip to main content">Langkau ke kandungan utama</a>
   <!-- ======================= STICKY TOP NAVIGATION ======================= -->
   <header class="topbar">
     <div class="topbar-inner">
@@ -98,8 +102,8 @@
     <div class="qh-modal-card">
       <div class="qh-modal-header">
         <div>
-          <span class="pill-badge pill-safe" data-en="Safe Emergency Panic Guide • Peaks ≤10m &amp; Always Subsides">Panduan Segera Panic Attack • Memuncak ≤10 Minit &amp; PASTI Surut</span>
-          <h2 id="qhModalTitle" style="margin:5px 0 0; font-size:1.22rem;" data-en="You Are Safe — Follow the Breathing Circle Below">Anda Selamat — Ikut Bulatan Nafas Di Bawah Perlahan-Lahan</h2>
+          <span class="pill-badge pill-safe" data-en="Safety First • Check Red Flags Before Assuming Panic">Keselamatan Dahulu • Semak Tanda Bahaya Sebelum Anggap Panik</span>
+          <h2 id="qhModalTitle" style="margin:5px 0 0; font-size:1.22rem;" data-en="Sit Somewhere Safe — Check Danger Signs, Then Breathe Slowly">Duduk di Tempat Selamat — Semak Tanda Bahaya, Kemudian Bernafas Perlahan</h2>
         </div>
         <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
           <div class="segmented-toggle" role="group" aria-label="Modal Language">
@@ -123,6 +127,10 @@
 
       <!-- PANE 1: BREATHING ORB FIRST (ABOVE THE FOLD ON MOBILE!) + 3 ULTRA-SHORT CALM ANCHORS -->
       <div id="qh-pane-step1" role="tabpanel" aria-labelledby="qh-tab-step1" data-qh-pane="step1">
+        <div class="alert-banner alert-warn safety-gate" role="alert">
+          <span data-en="🚨 &lt;strong&gt;Do not assume panic first:&lt;/strong&gt; call &lt;strong&gt;999 now&lt;/strong&gt; for crushing chest pain, first-ever severe chest pain/breathlessness, fainting, one-sided weakness or face droop, blue lips, or thoughts of self-harm. If none apply and a clinician has assessed similar episodes before, continue below.">🚨 <strong>Jangan terus anggap ini panik:</strong> hubungi <strong>999 sekarang</strong> jika sakit dada menghimpit, kali pertama sakit dada/sesak nafas teruk, pitam, lemah sebelah badan atau muka herot, bibir kebiruan, atau ada fikiran mencederakan diri. Jika tiada tanda ini dan episod serupa pernah dinilai doktor, teruskan di bawah.</span>
+          <a href="tel:999" class="btn-sos-primary safety-call" data-en="🚑 Call 999">🚑 Dail 999</a>
+        </div>
         <div class="first-aid-grid">
           <div class="breathing-box">
             <small id="sosRhythmSubtitle" style="text-transform:uppercase; font-weight:800; color:var(--accent-teal);" data-en="Start By Exhaling Trapped Chest Air (6s → 4s → 2s)">
@@ -349,7 +357,7 @@
   </div>
 
   <!-- ============================= MAIN CONTENT ============================= -->
-  <main id="top" class="container">
+  <main id="top" class="container" tabindex="-1">
     <!-- ============== SLIM ACTIVE LENS INDICATOR BAR ============== -->
     <div id="activeLensBanner" class="lens-status-strip" role="status">
       <div id="activeLensBannerText"></div>
@@ -378,11 +386,11 @@
           Serangan Panik &amp; Kecelaruan Panik — Triaj Klinikal, Protokol PCT &amp; Farmakoterapi
         </h1>
 
-        <p class="hero-lead layman-only" data-en="A &lt;strong&gt;panic attack&lt;/strong&gt; feels terrifying—racing heart, air hunger, and tingling hands—yet biologically it is a &lt;strong&gt;harmless false alarm of adrenaline&lt;/strong&gt;, not a failing heart or losing your mind. Take one calm step at a time below.">
-          <strong>Serangan panik</strong> memang terasa menakutkan—jantung laju, dada sempit, dan jari kebas—namun secara biologi ia hanyalah <strong>penggera keselamatan palsu</strong> di dalam otak, bukannya kerosakan jantung atau hilang akal. Terokai panduan tenang selangkah demi selangkah di bawah.
+        <p class="hero-lead layman-only" data-en="A &lt;strong&gt;panic attack&lt;/strong&gt; feels terrifying—racing heart, air hunger, and tingling hands—yet a clinician-confirmed panic attack is a &lt;strong&gt;false adrenaline alarm&lt;/strong&gt;, not a failing heart or losing your mind. First or different symptoms still need medical assessment. Take one calm step at a time below.">
+          <strong>Serangan panik</strong> memang terasa menakutkan—jantung laju, dada sempit, dan jari kebas—namun serangan panik yang telah disahkan doktor ialah <strong>penggera adrenalin palsu</strong>, bukannya kerosakan jantung atau hilang akal. Simptom kali pertama atau berbeza tetap perlu dinilai doktor. Terokai panduan tenang selangkah demi selangkah di bawah.
         </p>
-        <p class="hero-lead family-only" data-en="When a spouse, child, or colleague panics, their racing pulse and breathlessness are &lt;strong&gt;100% real biologically&lt;/strong&gt; (never 'acting up'), yet safe once red flags are ruled out. Use this Family View to learn the exact words to say, when to call &lt;strong&gt;999&lt;/strong&gt;, and how to support recovery without feeding avoidance.">
-          Apabila pasangan, anak, atau rakan diserang panik, debaran dan sesak nafas mereka adalah <strong>tindak balas biologi sebenar</strong> (bukan mengada-ngada), namun tidak membawa maut. Gunakan <strong>Paparan Keluarga</strong> ini untuk mengetahui ayat tepat yang menenangkan, bila perlu hubungi <strong>999</strong>, dan cara menyokong pemulihan tanpa menjadi 'tongkat pengelakan'.
+        <p class="hero-lead family-only" data-en="When a spouse, child, or colleague panics, their racing pulse and breathlessness are &lt;strong&gt;100% real biologically&lt;/strong&gt; (never 'acting up'), and usually settles once red flags are ruled out. Use this Family View to learn the exact words to say, when to call &lt;strong&gt;999&lt;/strong&gt;, and how to support recovery without feeding avoidance.">
+          Apabila pasangan, anak, atau rakan diserang panik, debaran dan sesak nafas mereka adalah <strong>tindak balas biologi sebenar</strong> (bukan mengada-ngada), dan selalunya surut selepas tanda bahaya disingkirkan. Gunakan <strong>Paparan Keluarga</strong> ini untuk mengetahui ayat tepat yang menenangkan, bila perlu hubungi <strong>999</strong>, dan cara menyokong pemulihan tanpa menjadi 'tongkat pengelakan'.
         </p>
         <p class="hero-lead clinical-only" data-en="Synthesizes fronto-limbic pathophysiology (amygdala–vmPFC circuitry, GABA-A/5-HT1A binding, subclinical pCO₂ instability &amp; ASIC1a/2 chemoreception), &lt;strong&gt;DSM-5-TR / ICD-11 (MB23.H vs 6B01)&lt;/strong&gt; criteria, cardiopulmonary/endocrine rule-out, &lt;strong&gt;Barlow &amp; Craske PCT / Craske Inhibitory Learning&lt;/strong&gt;, and stepped pharmacotherapy (&lt;strong&gt;WFSBP v3 2023, NICE CG113, Cochrane NMA 2023&lt;/strong&gt;).">
           Menggabungkan patofisiologi amigdala–vmPFC, kemoreseptor pH/CO₂ (<strong>ASIC1a/ASIC2</strong>), kriteria diagnostik <strong>DSM-5-TR &amp; ICD-11 (MB23.H lwn 6B01)</strong>, saringan kardiopulmonari/endokrin, protokol <strong>Barlow &amp; Craske PCT / Inhibitory Learning</strong>, serta hierarki farmakoterapi (<strong>WFSBP v3 2023, NICE CG113, Cochrane NMA 2023</strong>).
@@ -472,7 +480,7 @@
           </div>
 
           <div class="canvas-frame">
-            <canvas id="panicWaveCanvas" width="560" height="265"></canvas>
+            <canvas id="panicWaveCanvas" width="560" height="265" role="img" aria-label="Graf simulator gelombang adrenalin, paras karbon dioksida dan kitaran panik" data-en-aria="Simulator graph of the adrenaline wave, carbon dioxide level and panic cycle"></canvas>
           </div>
 
           <div class="three-col" style="margin-top:10px; gap:8px;">
@@ -500,7 +508,7 @@
           </p>
 
           <div class="canvas-frame" style="margin-bottom:10px;">
-            <canvas id="bodyMapCanvas" width="440" height="310"></canvas>
+            <canvas id="bodyMapCanvas" width="440" height="310" role="img" aria-label="Peta interaktif organ badan semasa serangan panik" data-en-aria="Interactive map of body organs during a panic attack"></canvas>
           </div>
 
           <div id="neuroDetailBox" class="reasoning-box" style="margin-bottom:10px;"></div>
@@ -879,7 +887,7 @@
           </div>
 
           <div class="canvas-frame" style="margin-bottom:12px;">
-            <canvas id="cbtCurveCanvas" width="520" height="225"></canvas>
+            <canvas id="cbtCurveCanvas" width="520" height="225" role="img" aria-label="Graf lengkung pembelajaran pendedahan CBT" data-en-aria="CBT exposure learning curve graph"></canvas>
           </div>
 
           <div class="reasoning-box" style="margin-bottom:12px; font-size:0.83rem;">

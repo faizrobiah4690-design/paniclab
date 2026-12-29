@@ -117,6 +117,13 @@
       el.setAttribute("title", en ? el.getAttribute("data-en-title") : el.dataset.msTitle);
     });
 
+    document.querySelectorAll("[data-en-aria]").forEach((el) => {
+      if (el.dataset.msAria === undefined) {
+        el.dataset.msAria = el.getAttribute("aria-label") || "";
+      }
+      el.setAttribute("aria-label", en ? el.getAttribute("data-en-aria") : el.dataset.msAria);
+    });
+
     document.querySelectorAll("[data-lang-switch]").forEach((btn) => {
       const isAct = btn.getAttribute("data-lang-switch") === (en ? "en" : "ms");
       btn.classList.toggle("active", isAct);
